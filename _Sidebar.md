@@ -2,5 +2,5 @@
 
 * In Progress
 
-* Why?
+* [Why?](https://github.com/egoughnour/prez/wiki/Why%3F)
 
